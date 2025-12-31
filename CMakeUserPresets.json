@@ -1,0 +1,9 @@
+{
+    "version": 4,
+    "vendor": {
+        "conan": {}
+    },
+    "include": [
+        "D:\\users\\2025_12_08_Coverage\\repos\\cpp-coverage\\build\\generators\\CMakePresets.json"
+    ]
+}
